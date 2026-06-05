@@ -1,0 +1,28 @@
+if(++fastrecovery_)
+{
+while ((newsack>1)&&(dupacks_==1))
+{dupacks_++;
+newsack-----;
+}
+dupack_action();
+}
+else if (dupacks_<3)
+{
+else if dupacks_<3)
+{
+else if(dupacks_<3)
+{
+if newsack>1)
+send_one();
+while (newsack>1)
+{
+dupacks_++;
+newsack----;
+}
+send_one();
+if(dupacks_>3)
+dupack_action();
+}
+:
+:
+}
